@@ -1,6 +1,6 @@
 # NYC Ride-Hailing Analytics Platform
 
-End-to-end ELT platform on Azure Databricks that turns raw NYC TLC trip
+End-to-end ELT platform on Databricks that turns raw NYC TLC trip
 records into a star-schema model for Power BI reporting.
 
 ## Overview
@@ -17,7 +17,7 @@ dashboards on demand, revenue, and trip behavior.
 | Gold   | Star schema: fact_trips + dimensions            | Delta  |
 
 ## Tech Stack
-Azure Databricks · PySpark · Spark SQL · Delta Lake · Azure Storage · Power BI · Git
+Azure Databricks · Spark SQL · Delta Lake · Azure Storage · Power BI · Git
 
 ## Data Model
 - **Fact:** `fact_trips` (grain: one row per trip)
